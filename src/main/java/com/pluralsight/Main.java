@@ -5,10 +5,11 @@ import java.util.Scanner;
 
 public class Main {
 
-    HashMap <String,String> inventory = new Hashmap<>();
+
 
     public static void main(String[] args) {
-        loadInventory(); // called loadInventory
+        HashMap<String,String> inventory = LoadInventory.load();
+        // called loadInventory
 
         Scanner input = new Scanner(System.in); // created scanner for input
         // Welcome Message
@@ -18,6 +19,9 @@ public class Main {
         System.out.print("Product Name: ");
         String productName = input.next();
         //search hashmap for product using if statement/contains key?
+        if (inventory.containsKey(productName)){
+            System.out.println("Product found: " + productName + "ID: " + inventory.get());
+        }
 
 
     }

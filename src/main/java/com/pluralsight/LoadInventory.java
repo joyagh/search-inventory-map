@@ -2,10 +2,13 @@ package com.pluralsight;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
+import java.util.HashMap;
 
 public class LoadInventory {
+    HashMap<String,String> inventory = new HashMap<>();
     //file path
     String fileName = "src/main/resources/inventory.csv";
+
 
     // open and read file line by line using buffered reader/ wrap in try catch
     try (BufferedReader bufferedReader = new BufferedReader(new FileReader(fileName))){
