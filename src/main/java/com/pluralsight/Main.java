@@ -21,6 +21,8 @@ public class Main {
         //search hashmap for product using if statement/contains key?
         if (inventory.containsKey(productName)){
             System.out.println("Product found: " + productName + "ID: " + inventory.get());
+        } else {
+            System.out.println("Product not found.");
         }
 
 
