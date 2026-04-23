@@ -17,7 +17,7 @@ public class Main {
 
         // Ask user to enter product name
         System.out.print("Product Name: ");
-        String productName = input.next();
+        String productName = input.nextLine();
         //search hashmap for product using if statement/contains key?
         if (inventory.containsKey(productName)){
             System.out.println("Product found: " + productName + "ID: " + inventory.get());
