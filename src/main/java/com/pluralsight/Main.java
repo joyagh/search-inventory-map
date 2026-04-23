@@ -13,9 +13,11 @@ public class Main {
         Scanner input = new Scanner(System.in); // created scanner for input
         // Welcome Message
         System.out.println(" Welcome to Our Inventory Search! ");
+
         // Ask user to enter product name
         System.out.print("Product Name: ");
-        //search hashmap for product using if statement
+        String productName = input.next();
+        //search hashmap for product using if statement/contains key?
 
 
     }
