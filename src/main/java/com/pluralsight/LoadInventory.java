@@ -39,6 +39,7 @@ public class LoadInventory {
             System.out.println("Error loading items.");
         }
             // return hashmap
+        return inventory;
 
 
     }
