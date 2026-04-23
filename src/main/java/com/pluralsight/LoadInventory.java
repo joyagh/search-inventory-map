@@ -18,12 +18,14 @@ public class LoadInventory {
             String[] parts = line.split("\\|");
 
             // if statement for 3 parts
-            if(parts.length >= 3 ){
+            if(parts.length >= 3 ) {
                 String id = parts[0];
                 String name = parts[1];
                 String price = parts[2];
+
+                // add products using hashmap
+                inventory.put(name, "ID: " + id + "Price: " + price);
             }
-            // add products using hashmap
             // sout
             // return hashmap
         }
