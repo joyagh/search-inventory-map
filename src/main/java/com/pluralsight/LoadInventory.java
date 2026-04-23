@@ -13,11 +13,17 @@ public class LoadInventory {
         String line;
 
         //loop theough each line with while loop
-        //split each line with | delimiter
-        // if statement for 3 parts
-        // add products using hashmap
-        // sout
-        // return hashmap
+        while((line = bufferedReader.readLine()) != null) {
+
+            String[] parts = line.split("\\|");
+
+
+            //split each line with | delimiter
+            // if statement for 3 parts
+            // add products using hashmap
+            // sout
+            // return hashmap
+        }
 
     }
 
